@@ -16,3 +16,10 @@ Or
 ## Activating the master node
 
 `eval "$(docker-machine env --swarm swarm-master)"`
+
+
+## Resources
+
+https://docker.wistia.com/medias/fp7kyhmvei
+
+https://docker.wistia.com/medias/fp7kyhmvei
