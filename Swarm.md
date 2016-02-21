@@ -1,3 +1,10 @@
 # Create a Swarm Cluster
 
+## Create the Discovery Token
 `sid=$(docker run swarm create)`
+
+## Create the Master
+`docker-machine create -d virtualbox --swarm --swarm-master --swarm-discovery token://$sid swarm-master`
+
+## Create a Worker
+`docker-machine create -d virtualbox --swarm --swarm-discovery token://$sid swarm-node-01`
