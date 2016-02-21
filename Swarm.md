@@ -13,3 +13,6 @@ Or
 
 `docker-machine create -d virtualbox --engine-label itype=frontend --swarm --swarm-discovery token://$sid swarm-node-01`
 
+## Activating the master node
+
+`eval "$(docker-machine env --swarm swarm-master)"`
