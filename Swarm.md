@@ -8,3 +8,8 @@
 
 ## Create a Worker
 `docker-machine create -d virtualbox --swarm --swarm-discovery token://$sid swarm-node-01`
+
+Or
+
+`docker-machine create -d virtualbox --engine-label itype=frontend --swarm --swarm-discovery token://$sid swarm-node-01`
+
